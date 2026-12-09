@@ -4,26 +4,24 @@ class Solution {
         int n=nums.length;
         if(n==0)
         {
-        return;
+            return;
         }
         k=k%n;
 
-        int[] rotate=new int[n];
-        int j=0;
-
-        for(int i=n-k;i<n;i++)
-        {
-            rotate[j]=nums[i];
-            j++;
-        }
-        for(int i=0;i<n-k;i++)
-        {
-            rotate[j]=nums[i];
-            j++;
-        }
-        for(int i=0;i<n;i++)
-        {
-            nums[i]=rotate[i];
-        }    
+        reverse(nums,0,n-1);
+        reverse(nums,0,k-1);
+        reverse(nums,k,n-1);   
     }
+    void reverse(int[] arr,int l,int r)
+        {
+            while(l<r)
+            {
+                int temp=arr[l];
+                arr[l]=arr[r];
+                arr[r]=temp;
+
+                l++;
+                r--;
+            }
+        }
 }
