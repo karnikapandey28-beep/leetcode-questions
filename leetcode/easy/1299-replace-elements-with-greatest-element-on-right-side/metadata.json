@@ -1,0 +1,22 @@
+{
+  "title": "Replace Elements with Greatest Element on Right Side",
+  "titleSlug": "replace-elements-with-greatest-element-on-right-side",
+  "frontendQuestionId": "1299",
+  "leetcodeUrl": "https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/",
+  "difficulty": "Easy",
+  "topics": [
+    "Array"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-10T11:00:15.570Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "NONE",
+  "helpLabel": "Solved solo",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-10T11:00:19.669Z"
+}
