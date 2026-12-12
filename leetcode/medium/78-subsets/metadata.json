@@ -1,0 +1,24 @@
+{
+  "title": "Subsets",
+  "titleSlug": "subsets",
+  "frontendQuestionId": "78",
+  "leetcodeUrl": "https://leetcode.com/problems/subsets/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Backtracking",
+    "Bit Manipulation"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-12T14:58:10.989Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "NONE",
+  "helpLabel": "Solved solo",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-12T14:58:14.756Z"
+}
