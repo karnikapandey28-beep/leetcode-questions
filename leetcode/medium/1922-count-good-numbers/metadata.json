@@ -1,0 +1,23 @@
+{
+  "title": "Count Good Numbers",
+  "titleSlug": "count-good-numbers",
+  "frontendQuestionId": "1922",
+  "leetcodeUrl": "https://leetcode.com/problems/count-good-numbers/",
+  "difficulty": "Medium",
+  "topics": [
+    "Math",
+    "Recursion"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-12T18:42:01.952Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "NONE",
+  "helpLabel": "Solved solo",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-12T18:42:08.233Z"
+}
