@@ -1,0 +1,30 @@
+r>>ans=new ArrayList<>();
+
+        solve(0,candidates,curr,ans,target);
+
+        return ans;    
+    }
+    public void solve(int index,int[] candidates,List<Integer>curr,List<List<Integer>>ans,int target)
+    {
+        //Base Condition
+        if(target==0)
+        {
+            ans.add(new ArrayList<>(curr));
+            return;
+        }
+        if(index == candidates.length || target<0)
+        {
+            return ;
+        }
+        //Include the element
+        curr.add(candidates[index]);
+        
+            solve(index,candidates,curr,ans,target-candidates[index]);
+
+        //Backtrack
+        curr.remove(curr.size()-1);
+
+        //Exclude
+        solve(index+1,candidates,curr,ans,target);
+    }
+}
