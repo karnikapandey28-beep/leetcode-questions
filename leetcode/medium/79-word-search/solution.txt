@@ -1,0 +1,17 @@
+nt cell as visited
+        char temp = board[row][col];
+        board[row][col] = '#';
+
+        // Explore all four directions
+        boolean found =
+            solve(row + 1, col, index + 1, board, word) ||
+            solve(row - 1, col, index + 1, board, word) ||
+            solve(row, col + 1, index + 1, board, word) ||
+            solve(row, col - 1, index + 1, board, word);
+
+        // Backtracking: restore original character
+        board[row][col] = temp;
+
+        return found;
+    }
+}

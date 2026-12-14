@@ -1,0 +1,26 @@
+{
+  "title": "Word Search",
+  "titleSlug": "word-search",
+  "frontendQuestionId": "79",
+  "leetcodeUrl": "https://leetcode.com/problems/word-search/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "String",
+    "Backtracking",
+    "Depth-First Search",
+    "Matrix"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-14T09:45:33.527Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-14T09:45:35.399Z"
+}
