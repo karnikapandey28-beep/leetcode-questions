@@ -1,4 +1,16 @@
-oid solve(int index,String digits,String curr,List<String>ans,String[] map)
+class Solution {
+    public List<String> letterCombinations(String digits) 
+    {
+        List<String>ans=new ArrayList<>();
+        if(digits.length()==0)
+        {
+            return ans;
+        }
+        String[] map={"","","abc","def","ghi","jkl","mno","pqrs","tuv","wxyz"};
+        solve(0,digits,"",ans,map);
+        return ans;    
+    }
+    public void solve(int index,String digits,String curr,List<String>ans,String[] map)
     {
         if(index==digits.length())
         {
