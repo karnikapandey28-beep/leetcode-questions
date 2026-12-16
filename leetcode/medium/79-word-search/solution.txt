@@ -1,17 +1,39 @@
-nt cell as visited
-        char temp = board[row][col];
-        board[row][col] = '#';
-
-        // Explore all four directions
-        boolean found =
-            solve(row + 1, col, index + 1, board, word) ||
-            solve(row - 1, col, index + 1, board, word) ||
-            solve(row, col + 1, index + 1, board, word) ||
-            solve(row, col - 1, index + 1, board, word);
-
-        // Backtracking: restore original character
-        board[row][col] = temp;
-
-        return found;
+              return true;
+                    }
+                }
+            }
+        }
+        return false;    
     }
-}
+    public boolean solve(int row,int col,int index,char[][] board,String word)
+    {
+        //Base Condition
+
+        if(index==word.length())
+        {
+            return true;
+        }
+        if(row<0 || col<0 || row>=board.length || col>=board[0].length || board[row][col]=='$')
+        {
+            return false;
+        }
+        if(board[row][col]!=word.charAt(index))
+        {
+            return false;
+        }
+        //Character mismatch
+        if(board[row][col]!=word.charAt(index))
+        {
+            return false;
+        }
+        char temp=board[row][col];
+        board[row][col]='$';  //visited
+
+        //Explore all four directions
+        boolean found=
+        solve(row+1,col,index+1,board,word) ||
+        solve(row-1,col,index+1,board,word) ||
+        solve(row,col+1,index+1,board,word) ||
+        solve(row, col-1,index+1,board,word);
+
+    
