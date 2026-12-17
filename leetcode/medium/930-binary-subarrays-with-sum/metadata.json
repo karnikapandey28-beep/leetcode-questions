@@ -1,0 +1,25 @@
+{
+  "title": "Binary Subarrays With Sum",
+  "titleSlug": "binary-subarrays-with-sum",
+  "frontendQuestionId": "930",
+  "leetcodeUrl": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Sliding Window",
+    "Prefix Sum"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-17T19:40:12.631Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "NONE",
+  "helpLabel": "Solved solo",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-17T19:40:15.449Z"
+}
