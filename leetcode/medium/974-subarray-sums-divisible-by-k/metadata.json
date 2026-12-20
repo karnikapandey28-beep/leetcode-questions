@@ -1,0 +1,24 @@
+{
+  "title": "Subarray Sums Divisible by K",
+  "titleSlug": "subarray-sums-divisible-by-k",
+  "frontendQuestionId": "974",
+  "leetcodeUrl": "https://leetcode.com/problems/subarray-sums-divisible-by-k/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Prefix Sum"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-20T19:21:42.594Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "NONE",
+  "helpLabel": "Solved solo",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-20T19:21:45.369Z"
+}
