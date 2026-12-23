@@ -1,0 +1,25 @@
+{
+  "title": "Same Tree",
+  "titleSlug": "same-tree",
+  "frontendQuestionId": "100",
+  "leetcodeUrl": "https://leetcode.com/problems/same-tree/",
+  "difficulty": "Easy",
+  "topics": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-23T19:14:30.341Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-23T19:14:32.153Z"
+}
